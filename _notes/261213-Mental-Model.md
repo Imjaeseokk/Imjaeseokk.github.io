@@ -51,7 +51,7 @@ Mental Model(정신 모델 또는 정신 모형)은 사용자가 현재 사용�
 
 이처럼 예상하지 못한 항목을 장바구니에 추가하는 것은 UX 디자인에서 **Sneaking(몰래 끼워 넣기)** 또는 **Preselection(사전 선택)**이라고 불리는 기만적 디자인 패턴이다.
 
-![Nomad Lane](./figures/261213-sneaking.png)
+![Nomad Lane](/figures/261213-sneaking.png)
 
 ### 뒤로 가기 버튼
 
@@ -86,7 +86,7 @@ Overlay가 열린 상태에서 뒤로 가기 버튼을 사용하는 경우에도
 
 예를 들어, 미시간대학교 도서관 웹사이트는 하나의 페이지에 두 개의 검색창을 제공하며, 각각 서로 다른 데이터베이스에 연결되어 있다. 
 
-![michigan library](./figures/261213-search-bar.png)
+![michigan library](/figures/261213-search-bar.png)
 
 페이지 오른쪽 상단에 있는 검색창은 도서관 이용과 관련된 정보를 검색하기 위한 것이며, 페이지 중앙에 있는 검색창은 학술 연구를 위한 것이다. 각 검색창에 제공된 도움말과 Placeholder 텍스트는 해당 검색창의 목적을 암시한다. 
 
