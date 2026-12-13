@@ -180,5 +180,6 @@ Overlay가 열린 상태에서 뒤로 가기 버튼을 사용하는 경우에도
 | Think-Aloud Method | 사용자가 생각과 예측을 말로 표현하도록 하여 멘탈 모델을 파악하는 방법 |
 
 ## References
+[NN/Group: mental model](https://www.nngroup.com/articles/mental-models/)
 
-NN/Group: mental model
+
